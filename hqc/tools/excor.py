@@ -37,7 +37,7 @@ def make_correlation_func(correlation):
     vwn_A = 0.0621814
     vwn_y0 = -0.10498
     vwn_b = 3.72744
-    vwn_c = 12.93532
+    vwn_c = 12.9352
     vwn_Yy0 = vwn_y0**2 + vwn_b * vwn_y0 + vwn_c
     vwn_Q = (4*vwn_c - vwn_b**2)**(1/2)
     vwn_c0 = vwn_A / 2
